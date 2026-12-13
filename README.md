@@ -69,3 +69,4 @@ Yes. Expose the envelope controls as host automation parameters and draw changes
 Devious Machines Multiplier is a product of Devious Machines. Windows and all host DAW names are trademarks of their respective owners. Envelope behavior and sidechain options can vary by host version.
 
 <!-- m:fecb2b5240 -->
+
